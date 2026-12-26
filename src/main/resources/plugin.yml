@@ -1,0 +1,50 @@
+name: NanoRTP
+version: 1.0.0
+main: me.swx.nanortp.NanoRTP
+api-version: 1.16
+author: swx
+description: Random teleportation plugin - near, far and region-based RTP.
+
+commands:
+  rtp:
+    description: Teleport to a random nearby location in the overworld.
+    usage: /rtp
+    permission: nanortp.rtp
+  rtpfar:
+    description: Teleport to a random far-away location in the overworld.
+    usage: /rtpfar
+    permission: nanortp.rtp.far
+  rtpregion:
+    description: Teleport near the region of a random online player.
+    usage: /rtpregion
+    permission: nanortp.rtp.region
+  nanortp:
+    description: NanoRTP administration command.
+    usage: /nanortp reload
+    permission: nanortp.admin
+
+permissions:
+  nanortp.*:
+    description: Grants access to every NanoRTP feature.
+    default: op
+    children:
+      nanortp.rtp: true
+      nanortp.rtp.far: true
+      nanortp.rtp.region: true
+      nanortp.admin: true
+      nanortp.bypass.cooldown: true
+  nanortp.rtp:
+    description: Allows use of /rtp.
+    default: true
+  nanortp.rtp.far:
+    description: Allows use of /rtpfar.
+    default: op
+  nanortp.rtp.region:
+    description: Allows use of /rtpregion.
+    default: op
+  nanortp.admin:
+    description: Allows use of /nanortp reload.
+    default: op
+  nanortp.bypass.cooldown:
+    description: Exempts the player from RTP cooldowns.
+    default: op

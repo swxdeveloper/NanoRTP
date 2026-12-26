@@ -1,0 +1,35 @@
+# настройка попыток и кулдаун
+settings:
+  cooldown-seconds: 15
+  max-attempts: 5
+# настройка дистанции ртп
+near:
+  min-radius: 300
+  max-radius: 1500
+  enabled-worlds:
+    - "world"
+
+far:
+  min-radius: 1500
+  max-radius: 3000
+  enabled-worlds:
+    - "world"
+
+region:
+  min-distance: 20
+  radius: 200
+  enabled-worlds:
+    - "world"
+
+messages:
+  prefix: "&8[&bNanoRTP&8] &7"
+  player-only: "&cЭта команда доступна только для игроков."
+  no-permission: "&cУ вас нет прав для использования этой команды."
+  invalid-world: "&cМир world не найден на сервере."
+  teleporting: "&7Ищем безопасное место для телепортации..."
+  teleported: "&aВы телепортированы на &f{x}, {y}, {z} &aв мире &f{world}&a!"
+  teleported-region: "&aВы телепортированы рядом с игроком &f{player} &aна &f{x}, {y}, {z} &aв мире &f{world}&a!"
+  cooldown: "&cПодождите &f{time} &cсек. перед следующей телепортацией."
+  no-safe-location: "&cНе удалось найти безопасное место. Попробуйте снова."
+  no-players-online: "&cНет доступных игроков для телепортации рядом с регионом."
+  reload: "&aКонфигурация NanoRTP перезагружена."
